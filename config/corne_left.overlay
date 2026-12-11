@@ -72,7 +72,3 @@
         };
     };
 };
-
-&mkp_input_listener {
-    input-processors = <&zip_mouse_temp_layer 3 2000>;
-};
