@@ -16,7 +16,7 @@
                         #binding-cells = <2>;
                         flavor = "balanced";
                         tapping-term-ms = <200>;
-                        bindings = <&mkp>, <&mo>;
+                        bindings = <&mo>, <&mkp>;
                 };
         };
 
