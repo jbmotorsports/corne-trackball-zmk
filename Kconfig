@@ -1,0 +1,4 @@
+config ZMK_TRACKBALL_SETTINGS
+    bool "Persistent trackball settings"
+    default y
+    select SETTINGS

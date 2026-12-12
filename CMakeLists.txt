@@ -1,0 +1,2 @@
+zephyr_library()
+zephyr_library_sources_ifdef(CONFIG_ZMK_TRACKBALL_SETTINGS src/trackball_settings.c)

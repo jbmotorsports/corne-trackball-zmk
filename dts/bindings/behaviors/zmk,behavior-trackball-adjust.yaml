@@ -1,0 +1,5 @@
+description: Adjust and persist trackball sensitivity or orientation
+
+compatible: "zmk,behavior-trackball-adjust"
+
+include: one_param.yaml

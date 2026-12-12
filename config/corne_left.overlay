@@ -62,17 +62,25 @@
          excluded-positions = <39 40 41>;
      };
 
+     trackball_settings_processor: trackball_settings_processor {
+         compatible = "zmk,input-processor-trackball-settings";
+         #input-processor-cells = <1>;
+     };
+
     trackball_listener {
         compatible = "zmk,input-listener";
         device = <&trackball>;
-         input-processors = <&zip_mouse_temp_layer 3 2000>;
+         input-processors = <
+             &trackball_settings_processor 0
+             &zip_mouse_temp_layer 3 2000
+         >;
 
         scroller {
             layers = <4>;
              input-processors = <
-                 &zip_xy_transform INPUT_TRANSFORM_Y_INVERT
+                 &trackball_settings_processor 1
                  &zip_xy_to_scroll_mapper
-                 &zip_scroll_scaler 1 4
+                 &trackball_settings_processor 2
                  &zip_mouse_temp_layer 3 2000
              >;
         };

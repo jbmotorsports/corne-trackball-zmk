@@ -1,0 +1,6 @@
+name: corne_trackball_settings
+build:
+  cmake: .
+  kconfig: Kconfig
+  settings:
+    dts_root: .

@@ -1,0 +1,5 @@
+description: Runtime orientation and scroll sensitivity for the PMW3610 input stream
+
+compatible: "zmk,input-processor-trackball-settings"
+
+include: ip_one_param.yaml
